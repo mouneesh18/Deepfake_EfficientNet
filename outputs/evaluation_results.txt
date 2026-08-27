@@ -1,0 +1,25 @@
+DEEPFAKE DETECTION EVALUATION
+============================================================
+
+Model: EfficientNet-B3 + Attention
+Test images: 2590
+
+Accuracy  : 0.6521
+Precision : 0.7905
+Recall    : 0.6394
+F1-Score  : 0.7070
+ROC-AUC   : 0.7212
+
+Confusion Matrix:
+[[ 602  288]
+ [ 613 1087]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        Real     0.4955    0.6764    0.5720       890
+        Fake     0.7905    0.6394    0.7070      1700
+
+    accuracy                         0.6521      2590
+   macro avg     0.6430    0.6579    0.6395      2590
+weighted avg     0.6891    0.6521    0.6606      2590
